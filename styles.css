@@ -1,0 +1,18 @@
+:root{--bg:#fff;--soft:#f0f3f1;--ink:#101714;--mute:#66756d;--green:#0F3D2E;--lime:#B6F23A}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1210;--soft:#1a221e;--ink:#f2f6f4;--mute:#98a79f}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 12px) 18px 110px}
+h1{font-size:28px;letter-spacing:-.5px;margin:8px 0 16px}
+.card{border-bottom:8px solid var(--soft);margin:0 -18px;padding:18px;line-height:1.7}
+button,input,select{font:inherit;width:100%;box-sizing:border-box;padding:15px;margin-top:8px;border-radius:10px;border:0;background:var(--soft);color:var(--ink);font-weight:600}
+button.main{background:var(--green);color:var(--lime);border-radius:40px;font-size:19px;font-weight:800;margin-top:16px}
+input[type=checkbox]{width:auto;margin-right:10px}
+nav{position:fixed;z-index:1000;bottom:0;left:0;right:0;display:flex;background:var(--bg);border-top:1px solid var(--soft);padding-bottom:env(safe-area-inset-bottom)}
+nav button{background:none;color:var(--mute);font-size:12px;padding:14px 0}
+nav button.on{color:var(--ink);font-weight:800;box-shadow:inset 0 3px var(--lime)}
+#map{height:36vh;margin:0 -18px;background:var(--soft);isolation:isolate}
+.stats{display:grid;grid-template-columns:1fr 1fr;text-align:center;gap:14px 0;padding:14px 0}
+.stats div:first-child{grid-column:span 2}
+.stats b{display:block;font-size:40px;font-variant-numeric:tabular-nums}
+.stats div:first-child b{font-size:76px;line-height:1.1}
+.stats span{color:var(--mute);font-size:13px}
+.bar{height:6px;background:var(--lime);border-radius:3px}
