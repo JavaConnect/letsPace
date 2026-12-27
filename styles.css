@@ -1,0 +1,12 @@
+:root{--bg:#f4f6f5;--card:#fff;--ink:#14201b;--green:#0F3D2E;--lime:#B6F23A}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1511;--card:#17241e;--ink:#eef5f1}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px -apple-system,system-ui,sans-serif;padding:calc(env(safe-area-inset-top) + 16px) 18px 110px}
+.card{background:var(--card);border-radius:14px;padding:16px;margin:12px 0}
+.big{font-size:80px;font-weight:800;margin:0;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;width:100%;box-sizing:border-box;padding:14px;margin-top:8px;border-radius:12px;border:1px solid #7a8a82;background:var(--card);color:var(--ink)}
+button.main{background:var(--lime);color:var(--green);border:0;font-weight:800}
+input[type=checkbox]{width:auto;margin-right:10px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--green);padding:6px 4px env(safe-area-inset-bottom)}
+nav button{background:none;border:0;color:#fff;font-size:13px;padding:14px 0}
+nav button.on{color:var(--lime);font-weight:800}
+.bar{height:10px;background:var(--lime);border-radius:5px}
